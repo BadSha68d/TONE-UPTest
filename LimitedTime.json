@@ -1,16 +1,66 @@
 {
-  "timeStart": {
-    "limitedYear": 2026,
-    "limitedMonth": 11,
-    "limitedDay": 1,
-    "limitedHour": 7,
-    "limitedMinute": 0
+  "BonfireNight": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 12,
+      "limitedDay": 22,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2027,
+      "limitedMonth": 1,
+      "limitedDay": 5,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    }
   },
-  "timeEnd": {
-    "limitedYear": 2026,
-    "limitedMonth": 11,
-    "limitedDay": 16,
-    "limitedHour": 7,
-    "limitedMinute": 0
+  "CopsAndRobbers": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 12,
+      "limitedDay": 22,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2027,
+      "limitedMonth": 1,
+      "limitedDay": 5,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    }
+  },
+  "KingOfTheHill": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 12,
+      "limitedDay": 7,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2027,
+      "limitedMonth": 1,
+      "limitedDay": 5,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    }
+  },
+  "CaptureTheFlag": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 12,
+      "limitedDay": 7,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2027,
+      "limitedMonth": 1,
+      "limitedDay": 5,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    }
   }
 }
